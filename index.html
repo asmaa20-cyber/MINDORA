@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>MINDORA | منصة التعلم الذكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">M</div>
+        <span>MINDORA</span>
+      </div>
+
+      <div class="menu-label">القائمة الرئيسية</div>
+
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link active">⌂ <span>الرئيسية</span></a>
+        <a href="#all-courses" class="nav-link">▤ <span>المقررات</span></a>
+        <a href="#assignments" class="nav-link">✓ <span>المهام</span></a>
+        <a href="#my-progress" class="nav-link">◷ <span>تقدمي الدراسي</span></a>
+        <a href="#mindora-quiz" class="nav-link">✧ <span>الاختبارات</span></a>
+        <a href="#digital-library" class="nav-link">📚 <span>المكتبة الرقمية</span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span>✦</span>
+          <h3>هل تحتاج مساعدة؟</h3>
+          <p>نحن هنا لمساعدتك في رحلتك التعليمية.</p>
+          <button id="helpBtn">تواصل معنا</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <div class="welcome">
+          <span>مرحباً بعودتك 👋</span>
+          <small>استعد لتحقيق إنجاز جديد اليوم</small>
+        </div>
+
+        <div class="top-actions">
+          <button class="language-btn" id="languageBtn">EN</button>
+          <button class="notification-btn">♧</button>
+          <div class="avatar">S</div>
+        </div>
+      </header>
+
+      <section class="hero" id="home">
+        <div class="hero-text">
+          <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+          <h1>تعلم بذكاء،<br><span>وحقق طموحك.</span></h1>
+          <p>كل خطوة تتعلمها اليوم تقربك من مستقبلك الذي تحلم به.</p>
+          <a href="#courses" class="primary-btn">اكتشف المقررات ←</a>
+        </div>
+        <div class="hero-decoration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-symbol">M</div>
+          <div class="floating-star">✦</div>
+        </div>
+      </section>
+      <section id="all-courses" class="courses-section">
+  <h2>المقررات التكنولوجية</h2>
+  <p>اكتشفي مقرراتك وابدئي رحلة التعلم</p>
+  <div id="courses-container"></div>
+</section>
+
+      <section class="stats-grid" id="progress">
+        <div class="stat-card">
+          <span>المقررات المسجلة</span>
+          <strong>06</strong>
+          <small>مقرراتك الحالية</small>
+        </div>
+        <div class="stat-card">
+          <span>الساعات التعليمية</span>
+          <strong>24</strong>
+          <small>إجمالي ساعات التعلم</small>
+        </div>
+        <div class="stat-card">
+          <span>الإنجاز الكلي</span>
+          <strong>68%</strong>
+          <small>أنت تتقدم بشكل رائع</small>
+        </div>
+      </section>
+      <section id="all-courses" class="courses-section">
+  <h2>المقررات التكنولوجية</h2>
+  <p>اكتشفي مقرراتك وابدئي رحلة التعلم</p>
+  <div id="courses-container"></div>
+</section>
+
+      <section class="section" id="courses">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">KEEP LEARNING</span>
+            <h2>مقرراتك التعليمية</h2>
+          </div>
+          <a href="#courses">عرض الكل ←</a>
+        </div>
+
+        <div class="courses-gri">
+          <article class="course-card">
+            <div class="course-icon">✦</div>
+            <span class="course-category">تكنولوجيا</span>
+            <h3>أساسيات التكنولوجيا الرقمية</h3>
+            <p>تعرف على أساسيات العالم الرقمي.</p>
+            <div class="progress-track"><span style="width:75%"></span></div>
+            <small>75% مكتمل</small>
+          </article>
+
+          <article class="course-card">
+            <div class="course-icon purple">◈</div>
+            <span class="course-category">مهارات</span>
+            <h3>مهارات التعلم الفعال</h3>
+            <p>طور مهاراتك ونظم وقتك بذكاء.</p>
+            <div class="progress-track"><span style="width:45%"></span></div>
+            <small>45% مكتمل</small>
+          </article>
+
+          <article class="course-card">
+            <div class="course-icon gold">⌘</div>
+            <span class="course-category">برمجة</span>
+            <h3>مقدمة في البرمجة</h3>
+            <p>ابدأ رحلتك في عالم البرمجة.</p>
+            <div class="progress-track"><span style="width:30%"></span></div>
+            <small>30% مكتمل</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="tasks">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">YOUR DAILY PLAN</span>
+            <h2>مهامك اليومية</h2>
+          </div>
+        </div>
+
+        <div class="task-list">
+          <label class="task-item">
+            <input type="checkbox">
+            <span>مراجعة المحاضرة الأولى</span>
+          </label>
+          <label class="task-item">
+            <input type="checkbox">
+            <span>إنهاء الاختبار التدريبي</span>
+          </label>
+          <label class="task-item">
+            <input type="checkbox">
+            <span>قراءة الوحدة الثانية</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="quiz-banner" id="quiz">
+        <div>
+          <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+          <h2>هل أنت مستعد للتحدي؟</h2>
+          <p>اختبر معلوماتك واكتشف مستوى تقدمك.</p>
+          <button id="quizBtn">ابدأ الاختبار الآن ←</button>
+        </div>
+        <div class="quiz-decoration">✧</div>
+      </section>
+
+      <footer>
+        © 2026 MINDORA — Learn. Explore. Master.
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <section class="courses-page" id="all-courses">
+  <div class="section-heading">
+    <span class="eyebrow">MINDORA ACADEMY</span>
+    <h2>المقررات التكنولوجية</h2>
+    <p>اكتشفي مهارات المستقبل وابدئي رحلة التعلم</p>
+  </div>
+
+  <div class="courses-grid">
+
+    <article class="course-card">
+      <div class="course-icon">💻</div>
+      <h3>أساسيات البرمجة</h3>
+      <p>تعلمي التفكير البرمجي واكتبي أول أكوادك.</p>
+      <span>12 درسًا</span>
+      <button onclick="openCourse('programming')">ابدئي التعلم</button>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🌐</div>
+      <h3>تصميم مواقع الويب</h3>
+      <p>تعلمي HTML وCSS وJavaScript.</p>
+      <span>15 درسًا</span>
+      <button onclick="openCourse('web')">ابدئي التعلم</button>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🤖</div>
+      <h3>الذكاء الاصطناعي</h3>
+      <p>اكتشفي أدوات وتطبيقات الذكاء الاصطناعي.</p>
+      <span>10 دروس</span>
+      <button onclick="openCourse('ai')">ابدئي التعلم</button>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🔐</div>
+      <h3>الأمن السيبراني</h3>
+      <p>تعلمي حماية بياناتك والتعامل الآمن مع الإنترنت.</p>
+      <span>8 دروس</span>
+      <button onclick="openCourse('security')">ابدئي التعلم</button>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🎨</div>
+      <h3>التصميم الجرافيكي</h3>
+      <p>تعلمي مبادئ التصميم والإبداع الرقمي.</p>
+      <span>9 دروس</span>
+      <button onclick="openCourse('design')">ابدئي التعلم</button>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">📚</div>
+      <h3>تكنولوجيا التعليم</h3>
+      <p>اكتشفي طرق توظيف التكنولوجيا في التعليم.</p>
+      <span>11 درسًا</span>
+      <button onclick="openCourse('education')">ابدئي التعلم</button>
+    </article>
+
+  </div>
+</sec<span></span>"><a href="#my-progress" class="nav-link">◷ <span>تقدمي الدراسي</span></a>
+  <div class="section-heading">
+    <span class="eyebrow">MY LEARNING JOURNEY</span>
+    <h2>تقدمي الدراسي</h2>
+    <p>تابعي نتائجك وإنجازاتك في MINDORA</p>
+  </div>
+
+  <div class="courses-grid">
+    <article class="course-card">
+      <div class="course-icon">📝</div>
+      <h3>الاختبارات المكتملة</h3>
+      <p id="completed-quizzes">0</p>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🏆</div>
+      <h3>آخر نتيجة</h3>
+      <p id="latest-score">لا توجد نتائج بعد</p>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">📊</div>
+      <h3>متوسط الدرجات</h3>
+      <p id="average-score">0%</p>
+    </article>
+  </div>
+</section>
+<section class="courses-page" id="assignments">
+  <div class="section-heading">
+    <span class="eyebrow">STUDY PLANNER</span>
+    <h2>مهامي الدراسية</h2>
+    <p>نظّمي وقتك وتابعي إنجاز مهامك الجامعية</p>
+  </div>
+
+  <div class="course-card">
+    <h3>📌 مهامك الحالية</h3>
+
+    <div id="task-list">
+      <label class="task-item">
+        <input type="checkbox">
+        مراجعة أساسيات البرمجة
+      </label>
+
+      <label class="task-item">
+        <input type="checkbox">
+        مشاهدة درس تصميم مواقع الويب
+      </label>
+
+      <label class="task-item">
+        <input type="checkbox">
+        حل اختبار الذكاء الاصطناعي
+      </label>
+    </div>
+
+    <p id="task-progress">أنجزتِ 0 من 3 مهام</p>
+  </div>
+</section>
+<section class="courses-page" id="student-profile">
+  <div class="section-heading">
+    <span class="eyebrow">STUDENT ACCOUNT</span>
+    <h2>الملف الشخصي</h2>
+    <p>بياناتك ورحلتك التعليمية على MINDORA</p>
+  </div>
+
+  <div class="course-card profile-card">
+    <div class="course-icon">👩🏻‍🎓</div>
+    <h3 id="student-name">طالب MINDORA</h3>
+    <p id="student-major">التخصص الجامعي</p>
+
+    <div class="profile-edit">
+      <input id="profile-name" type="text"
+        placeholder="اكتبي اسمك">
+
+      <input id="profile-major" type="text"
+        placeholder="اكتبي كليتك وتخصصك">
+
+      <button onclick="saveStudentProfile()">
+        حفظ البيانات
+      </button>
+    </div>
+  </div>
+</section>
+<section class="courses-page" id="digital-library">
+  <div class="section-heading">
+    <span class="eyebrow">MINDORA DIGITAL LIBRARY</span>
+    <h2>المكتبة الرقمية</h2>
+    <p>مصادرك التعليمية في مكان واحد</p>
+  </div>
+
+  <div class="courses-grid">
+
+    <article class="course-card">
+      <div class="course-icon">💻</div>
+      <h3>مراجع البرمجة</h3>
+      <p>مصادر لتعلم البرمجة من البداية.</p>
+      <a href="https://developer.mozilla.org/ar/docs/Learn_web_development"
+         target="_blank" rel="noopener">
+        استكشفي المصادر
+      </a>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🤖</div>
+      <h3>مصادر الذكاء الاصطناعي</h3>
+      <p>تعرفي على مفاهيم الذكاء الاصطناعي.</p>
+      <a href="https://www.ibm.com/think/topics/artificial-intelligence"
+         target="_blank" rel="noopener">
+        استكشفي المصادر
+      </a>
+    </article>
+
+    <article class="course-card">
+      <div class="course-icon">🔐</div>
+      <h3>مراجع الأمن السيبراني</h3>
+      <p>تعلمي أساسيات الحماية الرقمية.</p>
+      <a href="https://www.cisa.gov/topics/cybersecurity-best-practices"
+         target="_blank" rel="noopener">
+        استكشفي المصادر
+      </a>
+    </article>
+
+  </div>
+</section>
+</body>
+</html>
